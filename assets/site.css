@@ -621,3 +621,7 @@ a.car-s{display:block;cursor:pointer}
 .mnav-in{padding-top:6.5rem}
 .mnav nav a{font-size:1.5rem;padding:.42rem 0}
 a.chip{text-decoration:none}
+
+/* long email address: allow it to wrap instead of overflowing */
+a.em{overflow-wrap:anywhere}
+@media(min-width:900px){.ft-contact a.em{white-space:nowrap}}
